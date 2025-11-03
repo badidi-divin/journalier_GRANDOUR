@@ -1,0 +1,8 @@
+[08-May-2025 20:40:42 UTC] PHP Warning:  Undefined variable $_SERVEUR in /home/ntangant/public_html/benjamine/model/changer-statut.php on line 15
+[08-May-2025 20:40:42 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/ntangant/public_html/benjamine/model/changer-statut.php on line 15
+[08-May-2025 20:40:54 UTC] PHP Warning:  Undefined variable $_SERVEUR in /home/ntangant/public_html/benjamine/model/changer-statut.php on line 15
+[08-May-2025 20:40:54 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/ntangant/public_html/benjamine/model/changer-statut.php on line 15
+[08-May-2025 20:40:57 UTC] PHP Warning:  Undefined variable $_SERVEUR in /home/ntangant/public_html/benjamine/model/changer-statut.php on line 15
+[08-May-2025 20:40:57 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/ntangant/public_html/benjamine/model/changer-statut.php on line 15
+[08-May-2025 20:41:08 UTC] PHP Warning:  Undefined variable $_SERVEUR in /home/ntangant/public_html/benjamine/model/changer-statut.php on line 15
+[08-May-2025 20:41:08 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/ntangant/public_html/benjamine/model/changer-statut.php on line 15
